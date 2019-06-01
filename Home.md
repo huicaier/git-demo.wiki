@@ -1,4 +1,3 @@
-Welcome to git demo project!
+欢迎来到GitManuel,这个手册主要包含内容就是讲解git的常见命令，帮助我们更好的管理我们的代码版本；
 
-it is a demo to show how to use common git command!
-like checkout,commit,push etc;
+git是一个分布式的版本控制系统；主要用C语言完成开发
